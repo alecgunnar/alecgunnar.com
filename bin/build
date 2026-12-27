@@ -9,3 +9,4 @@ mkdir ./build
 echo "Copying site files"
 cp -R ./assets ./build
 cp -R ./index.html ./build
+cp -R ./llms.txt ./build
